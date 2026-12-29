@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (NEVER commit API keys)
+.env*
+!.env.example
+server/.env*
+client/.env*
+
+# Build outputs & desktop installers
+server/dist/
+client/dist/
+dist-desktop/
+release/
+*.exe
+*.zip
+
+# Local SQLite database & AI config files
+data/
+server/data/
+ai-config.json
+*.db
+*.db-shm
+*.db-wal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
